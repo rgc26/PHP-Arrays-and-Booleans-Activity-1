@@ -1,0 +1,151 @@
+<!doctype html>
+
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#4F7DC9">
+  <meta charset="UTF-8">
+  <title>PHP Arrays and Booleans: Catalog & Dashboard</title>
+  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Source+Code+Pro:400|Roboto:400,300,400italic,500,700|Roboto+Mono">
+  <link rel="stylesheet" href="//fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="https://storage.googleapis.com/claat-public/codelab-elements.css">
+  <style>
+    #done, #arrow-back { display: none !important; }
+  </style>
+</head>
+<body>
+  <google-codelab-analytics gaid="UA-49880327-14" ga4id=""></google-codelab-analytics>
+  <google-codelab codelab-gaid=""
+                  codelab-ga4id=""
+                  id="php-arrays-and-booleans-codelab"
+                  title="PHP Arrays and Booleans: Catalog & Dashboard"
+                  environment="web"
+                  feedback-link="https://github.com/your-repo">
+
+    <google-codelab-step label="Overview" duration="2">
+      <p>In this codelab, you will practice <strong>arrays</strong> and <strong>conditionals</strong> in PHP by building:</p>
+      <ul>
+        <li><strong>Activity 1</strong>: A product catalog for "GadgetGrove" using indexed, associative, and multidimensional arrays.</li>
+        <li><strong>Activity 2</strong>: A user dashboard for a "Community Portal" using booleans, if/else-if/else, switch, and ternaries.</li>
+      </ul>
+      <p>By the end, you'll know how to structure data with arrays and control logic with conditionals.</p>
+      <p><strong>Submission</strong>: Submit using GIT link.</p>
+      <ul>
+        <li><strong>GIT REPO</strong>: MidTermAct1and2</li>
+        <li><strong>GIT Commit Message</strong>: PHP Arrays and Booleans</li>
+        <li><strong>File Name</strong>: Act1.php, Act2.php</li>
+      </ul>
+    </google-codelab-step>
+
+    <google-codelab-step label="Prerequisites" duration="2">
+      <ul>
+        <li><strong>PHP</strong> installed and available on your system path.</li>
+        <li>A basic local server (e.g., <strong>XAMPP</strong>) or the PHP CLI: <code>php -S localhost:8000</code></li>
+        <li>A code editor.</li>
+      </ul>
+    </google-codelab-step>
+
+    <google-codelab-step label="Activity 1: GadgetGrove Catalog with Arrays" duration="30">
+      <p><strong>Objective</strong>: Use indexed, associative, and multidimensional arrays to organize and display product data.</p>
+      <h3 is-upgraded>Setup</h3>
+      <ol type="1">
+        <li>Create a file named <code>gadget_grove_catalog.php</code>.</li>
+        <li>Run it via the CLI (<code>php gadget_grove_catalog.php</code>) or through your local server.</li>
+      </ol>
+
+      <h3 is-upgraded>Task 1: Basic Product List (Indexed Array)</h3>
+      <ul>
+        <li><strong>Hint</strong>: Create <code>$productNames</code> as an indexed array of 4+ product names.</li>
+        <li><strong>Hint</strong>: Create <code>$productPrices</code> as an indexed array of prices in the same order.</li>
+        <li><strong>Hint</strong>: Use <code>implode(", ", $productNames)</code> to display names.</li>
+        <li><strong>Hint</strong>: Access prices by index 0 and <code>count($productPrices)-1</code>.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Task 2: Detailed Product View (Associative Array)</h3>
+      <ul>
+        <li><strong>Hint</strong>: Pick one product from Task 1.</li>
+        <li><strong>Hint</strong>: Create an associative array with keys: <code>name</code>, <code>price</code>, <code>brand</code>, <code>inStock</code>, <code>description</code>.</li>
+        <li><strong>Hint</strong>: Access values via string keys; use a ternary for <code>inStock</code>.</li>
+        <li><strong>Hint</strong>: Add a new key <code>warranty</code> and print it.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Task 3: Full Catalog (Multidimensional Array)</h3>
+      <ul>
+        <li><strong>Hint</strong>: Build an array of products where each product is an associative array.</li>
+        <li><strong>Hint</strong>: Include at least: <code>id</code>, <code>name</code>, <code>price</code>, <code>inStock</code>.</li>
+        <li><strong>Hint</strong>: Loop with <code>foreach</code> and print name + formatted price.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Expected Output (Example)</h3>
+      <pre><code>Product Names: Wireless Mouse, Mechanical Keyboard, USB-C Hub, Portable Speaker
+First product price: ₱25.99
+Last product price: ₱49.99
+
+Product: Mechanical Keyboard
+Brand: KeyTech
+Price: ₱79.99
+In Stock: Yes
+Warranty: 2 years
+
+--- Full Catalog ---
+Product: Wireless Mouse - Price: ₱25.99
+Product: Mechanical Keyboard - Price: ₱79.99
+Product: USB-C Hub - Price: ₱34.50</code></pre>
+    </google-codelab-step>
+
+    <google-codelab-step label="Activity 2: User Dashboard with Conditionals" duration="30">
+      <p><strong>Objective</strong>: Use booleans, comparison operators, if/else-if/else, switch, and ternaries to control dashboard behavior.</p>
+      <h3 is-upgraded>Setup</h3>
+      <ol type="1">
+        <li>Create a file named <code>user_dashboard.php</code>.</li>
+        <li>Run via CLI or local server.</li>
+      </ol>
+
+      <h3 is-upgraded>Task 1: Profile & Dynamic Messages (Ternaries)</h3>
+      <ul>
+        <li><strong>Hint</strong>: Define variables for username, role, active status, premium, and days since last login.</li>
+        <li><strong>Hint</strong>: Use a ternary to choose between admin welcome and username welcome.</li>
+        <li><strong>Hint</strong>: Use another ternary to branch on <code>$lastLoginDaysAgo &lt;= 1</code>.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Task 2: Feature Access (If / Else If / Else)</h3>
+      <ul>
+        <li><strong>Hint</strong>: First branch on inactive accounts and exit that path.</li>
+        <li><strong>Hint</strong>: Else-if chain on roles: administrator, moderator, member, else guest.</li>
+        <li><strong>Hint</strong>: Inside moderator/member, check premium for extra message.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Task 3: Notification Preferences (Switch)</h3>
+      <ul>
+        <li><strong>Hint</strong>: Set <code>$notificationPreference</code> to different values to test.</li>
+        <li><strong>Hint</strong>: Use <code>switch</code> with cases: <code>email</code>, <code>sms</code>, <code>both</code>, <code>none</code>, and a default.</li>
+      </ul>
+      
+
+      <h3 is-upgraded>Expected Output (Example)</h3>
+      <pre><code>Welcome, jane_doe!
+You logged in recently.
+
+✅ Access to Forum Posts and Profile Editor.
+⭐ Premium content library unlocked!
+
+✉️ Email notifications are enabled.</code></pre>
+    </google-codelab-step>
+
+  </google-codelab>
+
+  <script src="https://storage.googleapis.com/claat-public/native-shim.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/custom-elements.min.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/prettify.js"></script>
+  <script src="https://storage.googleapis.com/claat-public/codelab-elements.js"></script>
+  <script src="//support.google.com/inapp/api.js"></script>
+
+</body>
+</html>
+
+

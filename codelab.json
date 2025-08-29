@@ -1,0 +1,33 @@
+{
+  "environment": "web",
+  "format": "html",
+  "prefix": "https://storage.googleapis.com",
+  "mainga": "UA-49880327-14",
+  "updated": "2025-08-29T00:00:00+00:00",
+  "id": "php-arrays-and-booleans-codelab",
+  "duration": 70,
+  "title": "PHP Arrays and Booleans: Catalog & Dashboard",
+  "summary": "Practice arrays and conditionals in PHP by building a product catalog and a user dashboard.",
+  "source": "php-arrays-and-booleans-codelab.md",
+  "theme": "",
+  "status": [
+    "published"
+  ],
+  "category": [
+    "codelab",
+    "php",
+    "web-development",
+    "programming"
+  ],
+  "tags": [
+    "php",
+    "arrays",
+    "booleans",
+    "conditionals",
+    "web-development"
+  ],
+  "feedback": "https://github.com/your-repo",
+  "url": "php-arrays-and-booleans-codelab"
+}
+
+
